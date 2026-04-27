@@ -28,3 +28,9 @@ trading.db
 backend/.env
 frontend/.env
 .venv/
+
+# Next.js build artifacts
+.next/
+**/.next/
+*:.next/
+*D:\\*
